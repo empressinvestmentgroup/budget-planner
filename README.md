@@ -1,9 +1,9 @@
-# budget-planner
-Overview
+# Overview
+
 
 An interactive, client-facing budget planning tool designed for financial advisors at Empress Investment Group. Clients enter their monthly income and expenses, and the tool calculates totals, generates visualizations, and provides financial health benchmarks in real time.
 
-Features
+## Features
 
 ✓ Real-time calculations — Income, expenses, and surplus update instantly
 ✓ Visual breakdowns — Pie chart of expense categories and surplus projection chart
@@ -12,7 +12,7 @@ Features
 ✓ Print-to-PDF — Clients can save their completed plan locally
 ✓ Professional branding — Empress Investment Group colors and typography
 
-Privacy & Security
+## Privacy & Security
 
 No data is stored on servers.
 
